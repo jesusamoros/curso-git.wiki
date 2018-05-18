@@ -1,5 +1,5 @@
 # Welcome to the curso-git wiki!
-
+![](https://git-scm.com/images/logo@2x.png)
 ## Este curso es un curso básico sobre el aprendizaje de git + github
 
 ###  Objetivos del curso 
