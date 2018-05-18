@@ -19,4 +19,4 @@
 Todo esto y mucho más!!
 
 
-[Comandos](https://github.com/jesusamoros/curso-git/wiki/Chuleta-de-Comandos)
+[Ver página de Comandos](https://github.com/jesusamoros/curso-git/wiki/Chuleta-de-Comandos)
