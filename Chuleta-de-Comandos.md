@@ -1,0 +1,149 @@
+#######################
+
+COMANDOS ÚTILES GIT 
+
+##########################
+
+Creamos una carpeta en nuestri directorio
+y tecleamos 
+git init 
+creamos un archivo README
+git add README  // añadimos fichero readme
+git commint -m 'BotTelegram' // guardamos con comentarios
+
+
+
+git status
+  *Muestra estado, si tenemos algo de codigo pendiente de commit
+
+git show
+  *Muestra el último cambio realizado y sincronizado.
+
+git diff master nueva-rama-
+  *Muestra las diferencias entre 2 ramas
+git add index.html
+
+
+reset HEAD index.html
+
+git commit index.html index.html -a
+git commit index.html -a
+
+git commit index.html
+
+git reset --soft HEAD~1
+
+git commit -m "volvemos atras titulo"
+git push 
+  * Sincroniza la rama que queramos (UP SUBE nuevas lineas de local a github)
+git remote
+
+git remote  -v
+  *Servidores remotos
+git push (servidor)origin (RAMA)master 
+
+-------------
+git commit (archivo o '.'todo)  *guardamos cambios de ese archivo
+#TODO A LA VEZ ->  git commit comandos.txt && git add comandos.txt && git push
+#                  git commit .  && git add . && git push
+#                  git commit -am "volvemos atras titulo" &&  git add . && git push
+
+git add . *anadimos cambios
+git push . * sube cambios a github
+
+-------------------------------
+git pull origin master
+  * Sincroniza la rama que queramos (DOWN descarga nuevas lineas a local)
+git log
+
+git checkout caracteristica-nueva(rama)
+  *CAMBIAMOS DE RAMA VER CONSOLA
+
+#crear una nueva rama, "ir a la rama creandola antes"
+git checkout -b nueva-rama-la-crea-nueva
+
+#prueba de fusion de ramas
+*permite integrar código de una rama dentro de otra
+git merge master nueva-rama "podemos hacer tamb checkout master y luego git merge"
+
+#ver en que rama estamos 
+git branck
+
+# ver las ramas de un proyecto
+git log --graph --decorate  --oneline --all
+
+#añadimos carpeta para css
+git add css
+
+
+## PRATICAR CONFLICTOS 
+
+---------------------------------
+#LIMPIEZA Y ELIMINAR RAMAS
+git branch -d nombre-de-la-rama
+* -d no funciona si vas a perder trabajo.
+(comprueba que esta rama esta integrada en master )
+
+#eliminar forzadamente sin comprobar
+git branch -D nombre-de-la-rama
+
+git gc (limpia basura y compacta ramas eliminadas)
+This account is owned by a business.
+See our Corporate Terms of Service for details. 
+
+git commit --amend 
+* con este  comando podemos editar el último commit.
+* ADVERTENCIA no se debe hacer si ya hemos hecho push (enviado a git)
+*Conflictos , no se puede mezclar, no coinciden ids de los commits.
+
+#renombrar Ramas
+$ git branch -m nombre-rama nombre-rama-nueva
+ git push origin rama-thema-azul
+
+
+
+ !!Ver lenguaje de Marcas Smartdown!!
+
+
+ISSUE
+
+#comentarios en commit  
+Referenciar #1. en los comentarios.
+
+Cerrar issues
+#-> Closes #2
+
+Crear Organizaciones
+
+Fork, crea copia - Boton fork.
+Copia repositorio a tu cuenta.
+Editar o mejorar , luego subir al forz original del dueño del proyecto.
+
+
+//Imaginemos que hacemos 2 cambios unos en archivo.php y otro en stylos
+
+
+Hacemos commit y luego queremos volver atrás para separar cambios en 2 commits,#eliminar cambios
+git reset HEAD . (eliminamos los cambios del ultimo commit)
+
+#añadiento trozos de codigo  para trocear cambios
+git add -p archivo.php 
+#Muestra las lineas de cambios , añadir y , n 
+Luego hacemos git commit del archivo.php , comentamos los cambios y guardamos,
+
+Ahora hacemos git add . añade el resto de cambios, git commit .  (y comentamos lo que hace esta parte)
+
+Ahora hacemos  git push para subir cambios.
+
+
+
+# pull request , subir cambios o versiones a otros proyectos que hicimos fork.
+Tiene defusion, se hace desde la web , vale para hacer code review, comentarios etc..
+
+
+
+escribir codigo coloreado en la wiki
+
+'''html
+<h1> hola </h1>
+'''
