@@ -1,5 +1,6 @@
 # Welcome to the curso-git wiki!
 ![](https://git-scm.com/images/logo@2x.png)
+![](https://vcoprogramming.files.wordpress.com/2015/02/16-logo.jpg?w=300&h=225)
 ## Este curso es un curso básico sobre el aprendizaje de git + github
 
 ###  Objetivos del curso 
